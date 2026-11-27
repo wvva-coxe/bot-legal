@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ivvvx_ • นโยบายความเป็นส่วนตัวและข้อกำหนดการใช้งาน</title>
+  
+  <!-- Google Fonts: Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-pink: #ff8fa3;
+      --primary-pastel: #ffb7c5;
+      --pastel-light: #fff0f3;
+      --pastel-border: #ffd1dc;
+      --text-main: #2d3748;
+      --text-muted: #718096;
+      --bg-page: #fbfbfc;
+      --bg-card: #ffffff;
+      --accent-badge: #ffe3e8;
+      --accent-badge-text: #c92a54;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 10px 30px rgba(255, 183, 197, 0.2);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Prompt', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.8;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header Nav */
+    header {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--pastel-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--text-main);
+      text-decoration: none;
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, var(--primary-pink), var(--primary-pastel));
+      color: white;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+      padding: 6px 12px;
+      border-radius: 8px;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent-badge-text);
+      background-color: var(--pastel-light);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 860px;
+      margin: 40px auto 80px auto;
+      padding: 0 24px;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 48px 20px 40px 20px;
+      background: linear-gradient(180deg, var(--pastel-light) 0%, transparent 100%);
+      border-radius: 24px;
+      margin-bottom: 40px;
+      border: 1px solid var(--pastel-border);
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: var(--accent-badge);
+      color: var(--accent-badge-text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: #1a202c;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    .last-updated {
+      font-size: 0.88rem;
+      color: #a0aec0;
+      margin-top: 14px;
+    }
+
+    /* Content Cards */
+    .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--pastel-border);
+      border-radius: 20px;
+      padding: 38px 40px;
+      margin-bottom: 32px;
+      box-shadow: var(--shadow-sm);
+      scroll-margin-top: 90px;
+      transition: box-shadow 0.2s ease;
+    }
+
+    .section-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 2px solid var(--pastel-light);
+    }
+
+    .section-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--pastel-light);
+      border: 1px solid var(--pastel-border);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent-badge-text);
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #1a202c;
+    }
+
+    .article-block {
+      margin-bottom: 24px;
+    }
+
+    .article-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .article-block h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #2d3748;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .article-block p {
+      color: #4a5568;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 12px;
+      color: #4a5568;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    /* Highlight Box */
+    .callout-box {
+      background-color: var(--pastel-light);
+      border-left: 4px solid var(--primary-pink);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .callout-box p {
+      margin: 0;
+      font-weight: 500;
+      color: #4a5568;
+    }
+
+    .badge-no {
+      background-color: #fee2e2;
+      color: #991b1b;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    .badge-yes {
+      background-color: #e0f2fe;
+      color: #075985;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-right: 6px;
+    }
+
+    /* Contact Links & Buttons */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .contact-card {
+      background: var(--bg-page);
+      border: 1px solid var(--pastel-border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .contact-card:hover {
+      border-color: var(--primary-pink);
+      background: white;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-card span:first-child {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .contact-card span:last-child {
+      font-weight: 600;
+      color: var(--accent-badge-text);
+      word-break: break-all;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      border-top: 1px solid var(--pastel-border);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      background: white;
+    }
+
+    footer a {
+      color: var(--primary-pink);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .section-card {
+        padding: 24px 20px;
+      }
+      .hero {
+        padding: 32px 16px;
+      }
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Nav -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <span>ivvvx_</span>
+        <span class="brand-badge">Bot Docs</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#privacy">นโยบายความเป็นส่วนตัว</a></li>
+        <li><a href="#terms">ข้อกำหนดการใช้งาน</a></li>
+        <li><a href="#contact">ติดต่อเรา</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Hero Title -->
+    <div class="hero">
+      <span class="hero-tag">Official Legal Documentation</span>
+      <h1>เอกสารกำกับดูแลบอท ivvvx_</h1>
+      <p>นโยบายความเป็นส่วนตัวและข้อตกลงเงื่อนไขการใช้งาน เพื่อความปลอดภัย โปร่งใส และสร้างประสบการณ์ที่ดีสำหรับทุกชุมชน</p>
+      <div class="last-updated">อัปเดตล่าสุดเมื่อ: 27 พฤศจิกายน 2026</div>
+    </div>
+
+    <!-- ส่วนที่ 1: นโยบายความเป็นส่วนตัว (Privacy Policy) -->
+    <section id="privacy" class="section-card">
+      <div class="section-header">
+        <div class="section-icon">🔒</div>
+        <h2 class="section-title">นโยบายความเป็นส่วนตัว (Privacy Policy)</h2>
+      </div>
+
+      <div class="article-block">
+        <p>
+          พวกเราให้ความสำคัญอย่างยิ่งต่อการปกป้องสิทธิและความเป็นส่วนตัวของผู้ใช้ บอท <strong>ivvvx_</strong> จะเข้าถึงและจัดเก็บข้อมูลเท่าที่จำเป็นอย่างยิ่งต่อการประมวลผลคำสั่งและการทำงานของระบบเท่านั้น
+        </p>
+      </div>
+
+      <div class="article-block">
+        <h3>1. ข้อมูลที่บอทจัดเก็บ</h3>
+        <ul>
+          <li>
+            <span class="badge-yes">จัดเก็บ</span><strong>User ID (รหัสประจำตัวผู้ใช้ Discord):</strong> จัดเก็บในรูปแบบตัวเลขไอดี เพื่อใช้ผูกกับยอดเงินคงเหลือในระบบเศรษฐกิจ (Economy เช่น <code>!daily</code>, <code>!balance</code>, <code>!pay</code>) และการนับเวลาคูลดาวน์
+          </li>
+          <li>
+            <span class="badge-yes">จัดเก็บ</span><strong>Server ID (รหัสประจำตัวเซิร์ฟเวอร์):</strong> ใช้ในการระบุเซิร์ฟเวอร์สำหรับการตั้งค่าห้องเสียงเมื่อเล่นเพลง (<code>!play</code>) และการส่งข้อความต้อนรับสมาชิกใหม่
+          </li>
+        </ul>
+      </div>
+
+      <div class="article-block">
+        <h3>2. ข้อมูลที่บอท "ไม่จัดเก็บ" อย่างเด็ดขาด</h3>
+        <div class="callout-box">
+          <p>
+            <span class="badge-no">ไม่เก็บ</span><strong>ไม่บันทึกประวัติหรือเนื้อหาข้อความแชท (No Chat History Logging):</strong><br>
+            บอทอ่านข้อความแชทเฉพาะเมื่อขึ้นต้นด้วยคำนำหน้าคำสั่ง (เช่น <code>!</code>) เพื่อตอบสนองคำสั่งที่คุณเรียกใช้ในขณะนั้นเท่านั้น ไม่มีการบันทึก (Log) เก็บสำรอง หรือจัดเก็บข้อความส่วนตัวใด ๆ ลงในฐานข้อมูลเด็ดขาด
+          </p>
+        </div>
+        <ul>
+          <li><span class="badge-no">ไม่เก็บ</span><strong>ไม่มีการบันทึกเสียง (No Audio Recording):</strong> บอทเข้าห้องเสียงเพื่อสตรีมเปิดเพลงตามคำขอเท่านั้น ไม่มีการดักฟังหรือบันทึกเสียงผู้ใช้งาน</li>
+          <li><span class="badge-no">ไม่เก็บ</span><strong>ไม่เข้าถึงข้อมูลส่วนตัวภายนอก:</strong> ไม่เก็บรหัสผ่าน, เบอร์โทรศัพท์, ข้อมูลการเงิน หรือตัวตนจริงของผู้ใช้งาน</li>
+        </ul>
+      </div>
+
+      <div class="article-block">
+        <h3>3. วัตถุประสงค์และการคุ้มครองข้อมูล</h3>
+        <p>
+          ข้อมูลทางเทคนิคที่จัดเก็บจะใช้เพื่อการทำงานของฟังก์ชันภายในบอทเท่านั้น ไม่มีการนำข้อมูลไปขาย ส่งต่อ หรือเผยแพร่แก่บุคคลภายนอก ผู้ใช้งานมีสิทธิ์ร้องขอให้ลบข้อมูล User ID และประวัติในระบบได้ตลอดเวลา
+        </p>
+      </div>
+    </section>
+
+    <!-- ส่วนที่ 2: ข้อกำหนดการใช้งาน (Terms of Service) -->
+    <section id="terms" class="section-card">
+      <div class="section-header">
+        <div class="section-icon">📜</div>
+        <h2 class="section-title">ข้อกำหนดการใช้งาน (Terms of Service)</h2>
+      </div>
+
+      <div class="article-block">
+        <p>
+          การที่คุณเพิ่มหรือใช้งานบอท <strong>ivvvx_</strong> ในเซิร์ฟเวอร์ ถือว่าคุณตกลงที่จะปฏิบัติตามข้อกำหนดและเงื่อนไขเหล่านี้อย่างเคร่งครัด รวมถึงปฏิบัติตาม <a href="https://discord.com/terms" target="_blank" style="color: var(--accent-badge-text); text-decoration: underline;">ข้อกำหนดการใช้งานของ Discord</a>
+        </p>
+      </div>
+
+      <div class="article-block">
+        <h3>1. ข้อห้ามและระเบียบการใช้งาน</h3>
+        <ul>
+          <li>
+            <strong>ห้ามสแปมคำสั่ง (No Spamming):</strong> ห้ามส่งคำสั่งรัว ๆ ก่อกวน หรือใช้โปรแกรมสคริปต์อัตโนมัติ/บอทเสริม (Self-bot, User-bot) ในการส่งคำสั่งจำนวนมากจนกระทบต่อความเสถียรของระบบ
+          </li>
+          <li>
+            <strong>ห้ามใช้งานผิดกฎหมาย (No Illegal Activities):</strong> ห้ามใช้บอทในการเผยแพร่เนื้อหาที่ผิดกฎหมาย, ละเมิดสิทธิผู้อื่น, ส่งเสริมความรุนแรง, คำพูดสร้างความเกลียดชัง (Hate Speech) หรือการกลั่นแกล้งคุกคามทุกรูปแบบ
+          </li>
+          <li>
+            <strong>ห้ามพยายามเจาะระบบหรือแสวงหาผลประโยชน์ (No Exploitation):</strong> ห้ามหาช่องโหว่ (Bug/Glitch) ในการปั๊มยอดเงินระบบเศรษฐกิจ หรือพยายามทำลายระบบการทำงานของบอท
+          </li>
+        </ul>
+      </div>
+
+      <div class="article-block">
+        <h3>2. สิทธิ์ของผู้พัฒนาและการระงับการใช้งาน</h3>
+        <div class="callout-box" style="border-left-color: #ef4444; background-color: #fef2f2;">
+          <p style="color: #991b1b;">
+            ⚠️ <strong>การสงวนสิทธิ์ในการแบน (Right to Restrict Access):</strong><br>
+            ผู้พัฒนาขอสงวนสิทธิ์ในการระงับสิทธิ์, แบล็กลิสต์ (Blacklist) หรือแบนผู้ใช้งานและเซิร์ฟเวอร์ที่ละเมิดข้อกำหนดข้างต้นออกจากการใช้งานบอท ivvvx_ ทันที โดยมิต้องแจ้งให้ทราบล่วงหน้า
+          </p>
+        </div>
+        <p>
+          ผู้พัฒนาขอสงวนสิทธิ์ในการปรับปรุง เปลี่ยนแปลง หรือยุติการให้บริการบอททั้งหมดหรือบางส่วนตามความเหมาะสม โดยไม่ต้องรับผิดชอบต่อความเสียหายที่อาจเกิดขึ้น
+        </p>
+      </div>
+    </section>
+
+    <!-- ส่วนที่ 3: ช่องทางการติดต่อ (Contact Information) -->
+    <section id="contact" class="section-card">
+      <div class="section-header">
+        <div class="section-icon">💬</div>
+        <h2 class="section-title">ช่องทางการติดต่อ (Contact Information)</h2>
+      </div>
+
+      <div class="article-block">
+        <p>
+          หากคุณมีคำถาม ข้อเสนอแนะ รายงานข้อผิดพลาดของบอท หรือประสงค์ขอลบข้อมูลบัญชีออกจากระบบ สามารถติดต่อผู้พัฒนาได้โดยตรงผ่านช่องทางดังนี้:
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:thxnwxx2@gmail.com" class="contact-card">
+          <span>📧 ส่งอีเมลหาเรา</span>
+          <span>thxnwxx2@gmail.com</span>
+        </a>
+
+        <a href="https://discord.gg/qC7YvGFHX" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span>🎮 ชุมชน Discord Support</span>
+          <span>discord.gg/qC7YvGFHX</span>
+        </a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 <strong>ivvvx_</strong> Discord Bot. All rights reserved.</p>
+    <p style="margin-top: 6px; font-size: 0.82rem;">
+      Compliant with <a href="https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service" target="_blank">Discord Developer Terms of Service</a>
+    </p>
+  </footer>
+
+</body>
+</html>
